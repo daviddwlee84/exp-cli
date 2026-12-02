@@ -14,3 +14,7 @@
 /TODO.md export-ignore
 /backlog export-ignore
 /pitfalls export-ignore
+# BEGIN dev agent-history
+"/.specstory" export-ignore
+"/.specstory/**" export-ignore
+# END dev agent-history

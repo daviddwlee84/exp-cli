@@ -14,3 +14,7 @@ __pycache__/
 /site/
 
 /completions/
+# BEGIN dev agent-history
+/.specstory/history
+/.claude/plans
+# END dev agent-history
